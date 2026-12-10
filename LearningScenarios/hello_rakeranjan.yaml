@@ -6,10 +6,10 @@ metadata:
     scenarios.ai.sap.com/description: "Introduction to SAP AI Core"
     scenarios.ai.sap.com/name: "Tutorial - rakeranjan"
     executables.ai.sap.com/description: "Greets the user - rakeranjan"
-    executables.ai.sap.com/name: "Hello Pipeline - rakeranjan"
+    executables.ai.sap.com/name: "Hello-Pipeline-rakeranjan"
   labels:
-    scenarios.ai.sap.com/id: "learning"
-    ai.sap.com/version: "1.0"
+    scenarios.ai.sap.com/id: "learning-rakeranjan"
+    ai.sap.com/version: "1.1"
 spec:
   entrypoint: mypipeline
   templates:
